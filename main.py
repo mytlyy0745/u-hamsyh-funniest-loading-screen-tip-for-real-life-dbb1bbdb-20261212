@@ -1,12 +1,14 @@
 """Joke mechanism: fake-helpful loading-screen voice ('Tip:', second person,
 game vocabulary) applied to laundry, the classic never-ending adult chore.
-The clean turn is the pile 'evolving into a chair' — the universal fate of
+'No save point' is purer loading-screen vocabulary than 'never saves
+progress', and 'fold it today' names the exact chore players dodge. The
+clean turn is the pile 'evolving into a chair' — the universal fate of
 clean clothes — which lands in one sentence inside the word cap.
 """
 
 import os
 
-LINE = 'Tip: Laundry is a daily side quest that never saves progress; finish it today, or tomorrow it evolves into a chair.'
+LINE = 'Tip: Laundry is a daily side quest with no save point; fold it today, or tomorrow the pile evolves into a chair.'
 
 
 def main() -> None:
